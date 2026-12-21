@@ -15,7 +15,7 @@ import org.springframework.web.bind.annotation.*;
         description = "CRUD REST APIs in DigiBank to CREATE, UPDATE, FETCH AND DELETE card details"
 )
 @RestController
-@RequestMapping("/cards")
+//@RequestMapping("/cards")
 public class CardsController {
 
     @Autowired
@@ -43,7 +43,7 @@ public class CardsController {
         return ResponseEntity.status(response.getStatusCode()).body(response);
     }
 
-    @DeleteMapping("/delete")
+    @DeleteMapping("/delete-card")
     public ResponseEntity<?> deleteCardDetails(@RequestParam
                                                          @Pattern(regexp="(^$|[0-9]{10})",message = "Mobile number must be 10 digits")
                                                          String mobileNumber) {

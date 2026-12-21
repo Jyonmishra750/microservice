@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 @Tag(name = "Loan APIs", description = "CRUD APIs for Loans Module")
 @RestController
-@RequestMapping("/loans")
+//@RequestMapping("/loans")
 public class LoansController {
     @Autowired
     private LoansService loansService;

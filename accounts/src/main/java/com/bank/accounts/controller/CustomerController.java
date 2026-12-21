@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 
 @Tag(name = "Customer APIs", description = "CRUD APIs for Customer module")
 @RestController
-@RequestMapping("/customer")
+//@RequestMapping("/customer")
 public class CustomerController {
     @Autowired
     private CustomerService customerService;
@@ -36,7 +36,7 @@ public class CustomerController {
         return ResponseEntity.status(response.getStatusCode()).body(response);
     }
 
-    @DeleteMapping
+    @DeleteMapping("/delete-customer")
     public ResponseEntity<ResponseDTO> deleteCustomer(@RequestParam Long customerId) {
         ResponseDTO response = customerService.deleteCustomer(customerId);
         return ResponseEntity.status(response.getStatusCode()).body(response);
