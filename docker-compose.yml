@@ -1,0 +1,47 @@
+name: digiBank-microservices
+services:
+  accounts:
+    image: "jyonmishra/accounts:aj"
+    container_name: accounts-ms
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    deploy:
+      resources:
+        limits:
+          memory: 700M
+    networks:
+        - digiBank-network
+    pull_policy: always
+
+  loans:
+    image: "jyonmishra/loans:lj"
+    container_name: loans-ms
+    restart: unless-stopped
+    ports:
+      - "8083:8083"
+    deploy:
+      resources:
+        limits:
+          memory: 700M
+    networks:
+        - digiBank-network
+    pull_policy: always
+
+  cards:
+    image: "jyonmishra/cards:cj"
+    container_name: cards-ms
+    restart: unless-stopped
+    ports:
+      - "8082:8082"
+    deploy:
+      resources:
+        limits:
+          memory: 700M
+    networks:
+        - digiBank-network
+    pull_policy: always
+
+networks:
+  digiBank-network:
+    driver: bridge

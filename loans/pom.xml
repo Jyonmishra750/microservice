@@ -113,12 +113,13 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-maven-plugin</artifactId>
+                <groupId>com.google.cloud.tools</groupId>
+                <artifactId>jib-maven-plugin</artifactId>
+                <version>3.5.4</version>
                 <configuration>
-                    <image>
-                        <name>jyonmishra/${project.artifactId}:lj</name>
-                    </image>
+                    <to>
+                        <image>jyonmishra/${project.artifactId}:lj</image>
+                    </to>
                 </configuration>
             </plugin>
             <plugin>
