@@ -9,11 +9,6 @@ build/
 *.iws
 *.ipr
 
-# Local H2 Database files
-mdata/
-*.mv.db
-*.trace.db
-
 # OS / Logs
 .DS_Store
 Thumbs.db
